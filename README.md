@@ -1,5 +1,7 @@
 # Intune Hybrid Enrollment & Autopilot Repair Tool
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 A Windows GUI application for fixing broken Hybrid Azure AD Join, Intune enrollment, Autopilot, and Primary Refresh Token (PTR) issues.
 
 ## Features
